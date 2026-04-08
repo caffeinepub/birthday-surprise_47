@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque";
+    --font-body: "DM Sans";
+    --font-mono: monospace;
+    --radius: 1.25rem;
+
+    --background: 0.99 0.008 350;
+    --foreground: 0.2 0.04 260;
+    --card: 1.0 0 0;
+    --card-foreground: 0.2 0.04 260;
+    --popover: 0.98 0.005 355;
+    --popover-foreground: 0.2 0.04 260;
+
+    --primary: 0.68 0.18 355;
+    --primary-foreground: 0.99 0 0;
+
+    --secondary: 0.94 0.04 355;
+    --secondary-foreground: 0.25 0.05 260;
+    --muted: 0.96 0.01 355;
+    --muted-foreground: 0.52 0.04 265;
+
+    --accent: 0.78 0.16 25;
+    --accent-foreground: 0.99 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.92 0.03 355;
+    --input: 0.94 0.02 355;
+    --ring: 0.68 0.18 355;
+
+    --chart-1: 0.68 0.18 355;
+    --chart-2: 0.78 0.16 25;
+    --chart-3: 0.75 0.14 300;
+    --chart-4: 0.82 0.12 80;
+    --chart-5: 0.76 0.15 200;
+
+    --sidebar: 0.98 0.005 355;
+    --sidebar-foreground: 0.2 0.04 260;
+    --sidebar-primary: 0.68 0.18 355;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.94 0.04 355;
+    --sidebar-accent-foreground: 0.25 0.05 260;
+    --sidebar-border: 0.92 0.03 355;
+    --sidebar-ring: 0.68 0.18 355;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-fade {
+    transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-scale {
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s
+      ease-out;
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 12px 0 oklch(0.68 0.18 355 / 0.1);
+  }
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,23 @@
+{
+  "overview": "An interactive 5-screen birthday surprise website for a 17th birthday, featuring soft pastel pink aesthetics, playful fake buttons, confetti animations, background music, and heartfelt emotional messages from a sibling.",
+  "features": [
+    "5-screen sequential birthday surprise flow",
+    "Playful fake buttons with popup messages",
+    "Confetti animation across all screens",
+    "Background music starting on first click",
+    "Smooth screen transitions and hover effects",
+    "Emotional heartfelt birthday letter",
+    "Personality points reveal screen",
+    "Replay and hug interactions on final screen"
+  ],
+  "category": "entertainment",
+  "tags": [
+    "birthday",
+    "surprise",
+    "interactive",
+    "pastel",
+    "animations",
+    "emotional"
+  ],
+  "last_updated": "2026-04-08T19:48:16.455Z"
+}
